@@ -1,15 +1,10 @@
-
----
-
-## 4️⃣ **.gitignore**
-```gitignore
-# Ignore data files
-data/*.csv
-*.xlsx
-
-# Ignore Python cache
+# Python cache
 __pycache__/
 *.pyc
 
-# Ignore Jupyter checkpoints
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
